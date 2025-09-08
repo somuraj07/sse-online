@@ -16,7 +16,7 @@ export const sidebarLinks =[
     },
     {
         label:'Recordings',
-        route:'/recordings',
+        route:'/recording',
         imgUrl:'/icons/Video.svg'
     },
     {
